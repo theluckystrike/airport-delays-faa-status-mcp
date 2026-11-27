@@ -3,11 +3,12 @@
   "name": "io.github.theluckystrike/airport-delays-faa-status-mcp",
   "title": "Airport Delays (FAA Airport Status) MCP",
   "description": "Airport delays today from the FAA: ground stops, ground delay programs, closures, trip check.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/airport-delays-faa-status-mcp",
     "source": "github"
   },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/airport-delays-faa-status-mcp/",
   "remotes": [
     {
       "type": "streamable-http",
