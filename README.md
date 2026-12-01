@@ -137,3 +137,12 @@ CI (`.github/workflows/bundle.yml`) runs the tests, the type check and `wrangler
 ## License
 
 MIT
+
+## More MCP Servers and Readiness Check
+
+This server is part of the public MCP directory maintained by MCPStamp and Zovo.
+
+- [Live server page and setup guide](https://www.mcpstamp.com/free-servers/airport-delays-faa-status-mcp/) with hosted endpoint details and examples for this repo.
+- [Free MCP readiness checker](https://www.mcpstamp.com/check/) to score any MCP server for Claude, ChatGPT, and registry submission.
+- [MCP Readiness Audit ($490)](https://www.mcpstamp.com/services/#audit) for teams shipping a production server who want a hands-on security, schema, and store review.
+- [Zovo Pro MCP Bundle ($39 one-time)](https://mcp.zovo.one/buy/bundle?src=gh.airport-delays-faa-status-mcp) with hosted commercial servers and priority endpoints.
